@@ -1,0 +1,19 @@
+name: BeknunContracts
+version: 1.0.0
+main: pl.beknun.contracts.BeknunContracts
+api-version: '1.21'
+softdepend: [Vault]
+author: Beknun
+description: Player bounty contracts for Olicraft.
+commands:
+  contract:
+    description: Create, cancel and view player bounty contracts.
+    usage: /contract <create|cancel|list|top|help|reload>
+    aliases: [contracts, bounty, bountyhunt]
+permissions:
+  beknuncontracts.use:
+    description: Allows players to create and cancel contracts.
+    default: true
+  beknuncontracts.admin:
+    description: Allows administrators to reload BeknunContracts.
+    default: op

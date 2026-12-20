@@ -1,0 +1,14 @@
+# BeknunContracts settings
+# Economy transactions are handled through Vault and a Vault-compatible economy plugin.
+
+limits:
+  minimum-bounty: 100.0
+  maximum-bounty: 1000000.0
+  maximum-active-per-issuer: 5
+  maximum-contracts-per-target: 10
+
+leaderboard:
+  entries: 10
+
+messages:
+  broadcast-completed-contracts: true
